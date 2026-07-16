@@ -1,0 +1,13 @@
+category: Communication
+interface:
+  display_name: WhatsApp Bot Scaffold (Brazil)
+  short_description: Scaffold a WhatsApp bot using Meta Cloud API for Brazilian market.
+  icon_dark: './assets/icon-dark.png'
+  icon_light: './assets/icon-light.png'
+  default_prompt: Help me scaffold a WhatsApp bot for Brazil.
+  label:
+    - whatsapp
+    - bot
+    - meta-cloud-api
+    - brazil
+    - scaffold

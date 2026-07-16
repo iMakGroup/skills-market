@@ -1,0 +1,11 @@
+category: Backend
+interface:
+  display_name: Rust Best Practices
+  short_description: Write idiomatic and performant Rust code.
+  icon_dark: './assets/icon-dark.png'
+  icon_light: './assets/icon-light.png'
+  default_prompt: Help me write idiomatic Rust code.
+  label:
+    - rust
+    - backend
+    - systems

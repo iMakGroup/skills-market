@@ -1,0 +1,12 @@
+category: Security
+interface:
+  display_name: Sentry Issue Fixer
+  short_description: Debug and fix production issues from Sentry.
+  icon_dark: './assets/icon-dark.png'
+  icon_light: './assets/icon-light.png'
+  default_prompt: Help me fix Sentry issues in my project.
+  label:
+    - sentry
+    - debugging
+    - monitoring
+    - production

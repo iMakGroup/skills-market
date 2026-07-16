@@ -1,0 +1,12 @@
+category: Frontend
+interface:
+  display_name: shadcn/ui Components
+  short_description: Integrate and customize shadcn/ui components.
+  icon_dark: './assets/icon-dark.png'
+  icon_light: './assets/icon-light.png'
+  default_prompt: Help me add shadcn/ui components to my project.
+  label:
+    - shadcn
+    - ui
+    - tailwindcss
+    - frontend

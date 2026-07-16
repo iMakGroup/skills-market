@@ -1,0 +1,11 @@
+category: Security
+interface:
+  display_name: Semgrep Security Scan
+  short_description: Run static analysis security scans with Semgrep.
+  icon_dark: './assets/icon-dark.png'
+  icon_light: './assets/icon-light.png'
+  default_prompt: Scan my code for security vulnerabilities.
+  label:
+    - security
+    - static-analysis
+    - vulnerability

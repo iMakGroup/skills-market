@@ -1,0 +1,11 @@
+category: DevOps
+interface:
+  display_name: Render Deploy
+  short_description: Deploy applications to Render with Blueprint generation
+  icon_dark: ./assets/icon-dark.png
+  icon_light: ./assets/icon-light.png
+  default_prompt: Help me deploy my application to Render.
+  label:
+  - deployment
+  - render
+  - cloud

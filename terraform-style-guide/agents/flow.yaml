@@ -1,0 +1,11 @@
+category: DevOps
+interface:
+  display_name: Terraform Style Guide
+  short_description: Write Terraform HCL following HashiCorp conventions.
+  icon_dark: './assets/icon-dark.png'
+  icon_light: './assets/icon-light.png'
+  default_prompt: Help me write Terraform configurations.
+  label:
+    - terraform
+    - infrastructure-as-code
+    - devops

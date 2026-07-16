@@ -1,0 +1,11 @@
+category: Design
+interface:
+  display_name: Algorithmic Art
+  short_description: Create generative art with p5.js and seeded randomness
+  icon_dark: ./assets/icon-dark.png
+  icon_light: ./assets/icon-light.png
+  default_prompt: Create algorithmic art using p5.js with interactive parameter exploration.
+  label:
+  - creative
+  - generative-art
+  - p5js

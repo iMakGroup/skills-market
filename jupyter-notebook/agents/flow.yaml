@@ -1,0 +1,7 @@
+category: AI & ML
+interface:
+  display_name: 'Jupyter Notebook'
+  short_description: 'Create, scaffold, or edit clean, well-structured Jupyter notebooks for experiments and tutorials.'
+  icon_dark: './assets/icon-dark.png'
+  icon_light: './assets/icon-light.png'
+  default_prompt: 'Create or edit a Jupyter notebook for this task.'

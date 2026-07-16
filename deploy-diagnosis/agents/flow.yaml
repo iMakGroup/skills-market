@@ -1,0 +1,12 @@
+category: DevOps
+interface:
+  display_name: Deploy Diagnosis
+  short_description: Diagnose deployment failures and infrastructure issues.
+  icon_dark: './assets/icon-dark.png'
+  icon_light: './assets/icon-light.png'
+  default_prompt: Help me diagnose a deployment failure.
+  label:
+    - deploy
+    - diagnosis
+    - troubleshooting
+    - devops

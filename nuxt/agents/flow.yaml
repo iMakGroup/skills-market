@@ -1,0 +1,12 @@
+category: Frontend
+interface:
+  display_name: Nuxt
+  short_description: Build full-stack Vue apps with Nuxt.
+  icon_dark: './assets/icon-dark.png'
+  icon_light: './assets/icon-light.png'
+  default_prompt: Help me build a Nuxt application.
+  label:
+    - nuxt
+    - vue
+    - frontend
+    - ssr

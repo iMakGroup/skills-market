@@ -1,0 +1,585 @@
+{
+    "skills":  [
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Browser automation CLI for websites, Electron apps, Slack, QA, cloud browsers, screenshots, extraction, and interaction.",
+                       "name":  "agent-browser",
+                       "displayName":  "Agent Browser",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Create generative art with p5.js and seeded randomness",
+                       "name":  "algorithmic-art",
+                       "displayName":  "Algorithmic Art",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Build and architect ASP.NET Core web applications",
+                       "name":  "aspnet-core",
+                       "displayName":  "ASP.NET Core",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Set up TypeScript authentication with Better Auth.",
+                       "name":  "better-auth-best-practices",
+                       "displayName":  "Better Auth",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Build beautiful native apps with Expo Router.",
+                       "name":  "building-native-ui",
+                       "displayName":  "Expo Native UI",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Create posters, art, and visual designs as PNG/PDF",
+                       "name":  "canvas-design",
+                       "displayName":  "Canvas Design",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Build and deploy on the Cloudflare platform.",
+                       "name":  "cloudflare",
+                       "displayName":  "Cloudflare Workers \u0026 Pages",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Simplify and clean up code while preserving functionality.",
+                       "name":  "code-simplifier",
+                       "displayName":  "Code Simplifier",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Generate project-specific design system rules from Figma designs.",
+                       "name":  "create-design-system-rules",
+                       "displayName":  "Design System Rules",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Generate and edit images via the create_image and edit_image tools.",
+                       "name":  "create-image",
+                       "displayName":  "Create Image",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Design and document database schemas, tables, and relationships.",
+                       "name":  "database-blueprints",
+                       "displayName":  "Database Blueprints",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Verify deliverables against acceptance criteria and quality gates.",
+                       "name":  "delivery-acceptance",
+                       "displayName":  "Delivery Acceptance",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Diagnose deployment failures and infrastructure issues.",
+                       "name":  "deploy-diagnosis",
+                       "displayName":  "Deploy Diagnosis",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Turn a product idea into visual direction, page designs, spec, and faithful code restoration before building.",
+                       "name":  "design-then-build",
+                       "displayName":  "Design Then Build",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Build and test HTML/JS web games with Playwright",
+                       "name":  "develop-web-game",
+                       "displayName":  "Web Game Dev",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Write production-grade Python with modern standards.",
+                       "name":  "dignified-python",
+                       "displayName":  "Python Best Practices",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Structured workflow for co-authoring documentation",
+                       "name":  "doc-coauthoring",
+                       "displayName":  "Doc Co-Authoring",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Write structured technical docs using the Diátaxis framework.",
+                       "name":  "documentation-writer",
+                       "displayName":  "Documentation Writer",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Edit and review docx files",
+                       "name":  "docx",
+                       "displayName":  "Word Docs",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Generate diagrams and flowcharts from natural language.",
+                       "name":  "excalidraw-diagram-generator",
+                       "displayName":  "Excalidraw Diagram Generator",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Use Figma MCP for design-to-code work",
+                       "name":  "figma",
+                       "displayName":  "Figma",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Turn Figma designs into production-ready code",
+                       "name":  "figma-implement-design",
+                       "displayName":  "Figma Implement Design",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Look up latest docs and code examples for any library.",
+                       "name":  "find-docs",
+                       "displayName":  "Documentation Lookup",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Discover and install skills from the open agent skills ecosystem.",
+                       "name":  "find-skills",
+                       "displayName":  "Find Skills",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Search the web, scrape pages, and crawl sites.",
+                       "name":  "firecrawl",
+                       "displayName":  "Firecrawl Web Scraper",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Architect Flutter apps with a layered approach.",
+                       "name":  "flutter-architecting-apps",
+                       "displayName":  "Flutter App Architecture",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Visually polish or restyle an existing UI element when explicitly asked.",
+                       "name":  "frontend-design",
+                       "displayName":  "Frontend Design",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Create animation-rich HTML presentations or convert PowerPoint files.",
+                       "name":  "frontend-slides",
+                       "displayName":  "Frontend Slides",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Help respond to review comments and issues on the current GitHub pull request.",
+                       "name":  "gh-address-comments",
+                       "displayName":  "GitHub PR Review",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Comprehensive GitHub CLI (gh) command reference.",
+                       "name":  "gh-cli",
+                       "displayName":  "GitHub CLI",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Helps you understand and fix failed checks on GitHub pull requests.",
+                       "name":  "gh-fix-ci",
+                       "displayName":  "CI Helper",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Generate smart conventional commit messages from diffs.",
+                       "name":  "git-commit",
+                       "displayName":  "Git Commit",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Write optimized GraphQL queries, mutations, and fragments.",
+                       "name":  "graphql-operations",
+                       "displayName":  "GraphQL Operations",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Design robust GraphQL schemas with best practices.",
+                       "name":  "graphql-schema",
+                       "displayName":  "GraphQL Schema Design",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Fine-tune LLMs on HuggingFace cloud GPUs.",
+                       "name":  "hugging-face-model-trainer",
+                       "displayName":  "HuggingFace Model Trainer",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Generate and edit images via OpenAI Image API",
+                       "name":  "imagegen",
+                       "displayName":  "Image Generation",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Create, scaffold, or edit clean, well-structured Jupyter notebooks for experiments and tutorials.",
+                       "name":  "jupyter-notebook",
+                       "displayName":  "Jupyter Notebook",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Build RAG pipelines with LangChain.",
+                       "name":  "langchain-rag",
+                       "displayName":  "LangChain RAG",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Manage Linear issues in flow",
+                       "name":  "linear",
+                       "displayName":  "Linear",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Guidance for building high-quality MCP servers that let LLMs safely and effectively interact with external services.",
+                       "name":  "mcp-builder",
+                       "displayName":  "MCP Builder",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Deploy web projects to Netlify with the Netlify CLI",
+                       "name":  "netlify-deploy",
+                       "displayName":  "Netlify Deploy",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Capture conversations into structured Notion pages",
+                       "name":  "notion-knowledge-capture",
+                       "displayName":  "Notion Knowledge Capture",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Prepare meeting materials with Notion context",
+                       "name":  "notion-meeting-intelligence",
+                       "displayName":  "Notion Meeting Prep",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Research Notion content and produce briefs/reports",
+                       "name":  "notion-research-documentation",
+                       "displayName":  "Notion Research Documentation",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Turn Notion specs into implementation plans, tasks, and progress tracking",
+                       "name":  "notion-spec-to-implementation",
+                       "displayName":  "Notion Spec to Implementation",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Build full-stack Vue apps with Nuxt.",
+                       "name":  "nuxt",
+                       "displayName":  "Nuxt",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Read, analyze, and create PDFs",
+                       "name":  "pdf",
+                       "displayName":  "PDF",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Automate real browsers from the terminal",
+                       "name":  "playwright",
+                       "displayName":  "Playwright",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Control your Chrome browser via Playwriter extension.",
+                       "name":  "playwriter",
+                       "displayName":  "Playwriter",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Create, read, edit, or modify .pptx files.",
+                       "name":  "pptx",
+                       "displayName":  "PPT",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Create high-quality Pull Requests following repo standards.",
+                       "name":  "pr-creator",
+                       "displayName":  "PR Creator",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Generate production-grade Product Requirements Documents.",
+                       "name":  "prd",
+                       "displayName":  "PRD Generator",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Set up and configure Prisma ORM with any database.",
+                       "name":  "prisma-database-setup",
+                       "displayName":  "Prisma Database Setup",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Write reliable infrastructure-as-code with Pulumi.",
+                       "name":  "pulumi-best-practices",
+                       "displayName":  "Pulumi Best Practices",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Optimize React Native app performance and bundle size.",
+                       "name":  "react-native-best-practices",
+                       "displayName":  "React Native Best Practices",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Optimize Redis data structures, queries, and caching.",
+                       "name":  "redis-development",
+                       "displayName":  "Redis Best Practices",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Improve code structure without changing behavior.",
+                       "name":  "refactor",
+                       "displayName":  "Code Refactor",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Deploy applications to Render with Blueprint generation",
+                       "name":  "render-deploy",
+                       "displayName":  "Render Deploy",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Triage and prioritize runtime errors from logs and stack traces.",
+                       "name":  "runtime-error-triage",
+                       "displayName":  "Runtime Error Triage",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Write idiomatic and performant Rust code.",
+                       "name":  "rust-best-practices",
+                       "displayName":  "Rust Best Practices",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Capture screenshots",
+                       "name":  "screenshot",
+                       "displayName":  "Screenshot",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Security reviews and secure-by-default guidance",
+                       "name":  "security-best-practices",
+                       "displayName":  "Security Best Practices",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Analyze git repos for security ownership and bus factor",
+                       "name":  "security-ownership-map",
+                       "displayName":  "Security Ownership Map",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Repo-grounded threat modeling and abuse-path analysis",
+                       "name":  "security-threat-model",
+                       "displayName":  "Security Threat Model",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Run static analysis security scans with Semgrep.",
+                       "name":  "semgrep",
+                       "displayName":  "Semgrep Security Scan",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Debug and fix production issues from Sentry.",
+                       "name":  "sentry-fix-issues",
+                       "displayName":  "Sentry Issue Fixer",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Integrate and customize shadcn/ui components.",
+                       "name":  "shadcn-ui",
+                       "displayName":  "shadcn/ui Components",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Create skills simply by chatting with flow.",
+                       "name":  "skill-creator",
+                       "displayName":  "Skill Creator",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Create animated GIFs optimized for Slack",
+                       "name":  "slack-gif-creator",
+                       "displayName":  "Slack GIF Creator",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Convert text to speech via OpenAI Audio API",
+                       "name":  "speech",
+                       "displayName":  "Text to Speech",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Optimize Postgres queries and schema with Supabase best practices.",
+                       "name":  "supabase-postgres-best-practices",
+                       "displayName":  "Supabase Postgres",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Write Terraform HCL following HashiCorp conventions.",
+                       "name":  "terraform-style-guide",
+                       "displayName":  "Terraform Style Guide",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Apply pre-set or custom themes to slides, docs, and pages",
+                       "name":  "theme-factory",
+                       "displayName":  "Theme Factory",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Transcribe audio with optional speaker diarization",
+                       "name":  "transcribe",
+                       "displayName":  "Audio Transcribe",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Scalable React component architecture and composition patterns.",
+                       "name":  "vercel-composition-patterns",
+                       "displayName":  "React Composition Patterns",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Deploy apps and agents with zero configuration on Vercel. No account required.",
+                       "name":  "vercel-deploy",
+                       "displayName":  "Vercel Deploy",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Optimize React and Next.js performance with Vercel\u0027s guidelines.",
+                       "name":  "vercel-react-best-practices",
+                       "displayName":  "React Best Practices",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Audit and optimize web performance with Core Web Vitals.",
+                       "name":  "web-perf",
+                       "displayName":  "Web Performance Audit",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Automatically tests web apps and helps AI find and fix bugs faster.",
+                       "name":  "webapp-testing",
+                       "displayName":  "Web App Testing",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Scaffold a WhatsApp bot using Meta Cloud API for Brazilian market.",
+                       "name":  "whatsapp-bot-scaffold",
+                       "displayName":  "WhatsApp Bot Scaffold (Brazil)",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Reference for WhatsApp Business API best practices in Brazil.",
+                       "name":  "whatsapp-brazil-knowledge",
+                       "displayName":  "WhatsApp Brazil Knowledge",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Write production-grade Cloudflare Workers code.",
+                       "name":  "workers-best-practices",
+                       "displayName":  "Cloudflare Workers",
+                       "iconDark":  "./assets/icon-dark.png"
+                   },
+                   {
+                       "iconLight":  "./assets/icon-light.png",
+                       "description":  "Create, edit, and analyze spreadsheets",
+                       "name":  "xlsx",
+                       "displayName":  "Spreadsheet",
+                       "iconDark":  "./assets/icon-dark.png"
+                   }
+               ]
+}
