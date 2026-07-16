@@ -39,4 +39,4 @@ Install any skill directly from the Flow desktop app:
 
 ## License
 
-MIT
+Apache 2.0
